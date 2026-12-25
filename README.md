@@ -200,3 +200,9 @@ Thanks also to everyone who has contributed to this project, by reporting a prob
 This app is an independent, unofficial client, made and maintained by its own developer. It is not a Mozilla product: Mozilla did not make it, does not own, sponsor, or endorse it, and has no part in its development or support. Questions and problems about the app belong in this repository, not with Mozilla.
 
 You sign in with your own Mozilla account. The account's terms, data limit, and availability are set by Mozilla. Your password and sign-in tokens stay on your device.
+
+
+## 📌 使用说明
+本仓库资源仅供学习参考，请合理合规使用。
+使用中有疑问，可在 Issue 留言交流。
+感谢支持，欢迎 Star ⭐
